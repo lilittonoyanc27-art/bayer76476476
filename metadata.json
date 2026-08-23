@@ -1,0 +1,6 @@
+{
+  "name": "Поле Чудес: Испанский и Армянский",
+  "description": "Интерактивная игра Поле Чудес и 50 упражнений на испанские времена (Pretérito Perfecto / Indefinido / Imperfecto) с переводом на армянский язык и главным словом 'aproximadamente'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
